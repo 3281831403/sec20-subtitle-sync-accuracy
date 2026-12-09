@@ -1,0 +1,8 @@
+[project]
+name = "sec20-subtitle-sync-accuracy"
+version = "0.1.0"
+description = "Subtitle drift compensation trading sync-score accuracy against payload size"
+requires-python = ">=3.9"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
